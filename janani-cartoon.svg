@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" role="img" aria-labelledby="title desc">
+  <title id="title">A girl working on a laptop</title>
+  <desc id="desc">A soft pastel cartoon illustration of a young woman with long dark hair sitting at a desk and looking at her laptop, surrounded by tiny stars and plants.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eee4f3"/><stop offset="1" stop-color="#f8eee5"/></linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211d29"/><stop offset=".55" stop-color="#342b3c"/><stop offset="1" stop-color="#17151e"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9c8e5"/><stop offset="1" stop-color="#b9a3ca"/></linearGradient>
+    <linearGradient id="laptop" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9d1e1"/><stop offset="1" stop-color="#aaa0b8"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <!-- soft decorative backdrop -->
+  <ellipse cx="282" cy="382" rx="205" ry="20" fill="#8c789b" opacity=".13" filter="url(#shadow)"/>
+  <circle cx="275" cy="205" r="177" fill="url(#backdrop)"/>
+  <circle cx="275" cy="205" r="157" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/>
+  <path d="M92 110l8-17 8 17 17 8-17 8-8 17-8-17-17-8z" fill="#aa91bd" opacity=".85"/>
+  <path d="M443 155l6-13 6 13 13 6-13 6-6 13-6-13-13-6z" fill="#aa91bd" opacity=".8"/>
+  <circle cx="420" cy="88" r="5" fill="#c5afcf"/><circle cx="119" cy="278" r="4" fill="#c5afcf"/>
+  <path d="M154 334c-8-50 1-94 29-125 22-24 54-36 91-36 61 0 111 42 119 107l-2 74z" fill="url(#hair)"/>
+  <!-- body and sweater -->
+  <path d="M174 330c14-53 53-79 102-79 52 0 92 28 109 79l22 62H148z" fill="url(#top)"/>
+  <path d="M220 275c11 19 28 30 54 30 25 0 44-11 56-30l23 22c-18 34-46 52-79 52-34 0-63-18-79-52z" fill="#e9dfee"/>
+  <!-- neck and face in side profile looking toward laptop -->
+  <path d="M290 219c-2 27 4 43 23 53-14 19-37 25-59 13-17-10-27-27-25-48z" fill="#d99f7f"/>
+  <path d="M214 137c11-44 49-68 91-55 41 12 57 49 44 91-10 34-36 60-66 61-29 1-58-23-68-54-5-15-5-29-1-43z" fill="#e8b896"/>
+  <!-- hair cap and long flowing hair -->
+  <path d="M208 159c-8-47 18-91 66-101 43-9 84 14 94 57 5 22 0 44-7 60-6-23-21-42-41-53-21 18-52 28-91 25-5 20-13 36-24 48-5-12-3-24 3-36z" fill="url(#hair)"/>
+  <path d="M210 150c-20 33-25 81-12 131 7 27 20 46 37 58-11-42-8-83 4-118 8-23 18-41 31-54z" fill="url(#hair)"/>
+  <path d="M326 125c25 19 39 49 36 82-2 31-13 57-32 79 9-43 4-83-15-119z" fill="url(#hair)"/>
+  <!-- face profile details -->
+  <path d="M329 173c-7 5-13 7-21 6" fill="none" stroke="#67474a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M333 191c8 5 14 4 20-1-5 12-13 17-21 12" fill="#d28e79"/>
+  <path d="M316 211c8 6 18 6 25 0" fill="none" stroke="#a95f62" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="331" cy="176" r="3.5" fill="#352a31"/>
+  <path d="M318 165c7-5 15-5 22-1" fill="none" stroke="#49313a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="267" cy="143" r="4" fill="#d9b4c6" opacity=".9"/>
+  <!-- desk -->
+  <path d="M78 350h406v13H78z" rx="6" fill="#c6b6ce"/>
+  <path d="M119 363h9v44h-9zM434 363h9v44h-9z" fill="#b09ebc"/>
+  <!-- laptop screen and base -->
+  <path d="M230 220c0-8 6-14 14-14h150c8 0 14 6 14 14v112H230z" fill="url(#laptop)" stroke="#93879e" stroke-width="2"/>
+  <rect x="241" y="218" width="156" height="101" rx="7" fill="#f7f2f8"/>
+  <rect x="251" y="229" width="136" height="80" rx="4" fill="#eee6f2"/>
+  <path d="M270 251h45M270 265h75M270 279h55" stroke="#9c83ad" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+  <circle cx="376" cy="251" r="5" fill="#b7a0c7"/><circle cx="376" cy="267" r="5" fill="#d7b5c3"/>
+  <path d="M213 333h211l22 14H193z" fill="#b7aabd" stroke="#93879e" stroke-width="2"/>
+  <path d="M286 337h65" stroke="#8d8297" stroke-width="3" stroke-linecap="round"/>
+  <!-- hands on keyboard -->
+  <path d="M205 321c13-9 27-10 40-3l21 13-12 12-44-5c-10-1-14-10-5-17z" fill="#e8b896"/>
+  <path d="M385 322c-12-9-26-10-39-3l-20 13 12 12 43-5c11-1 14-10 4-17z" fill="#e8b896"/>
+  <!-- tiny desk plant and notebook -->
+  <path d="M463 333h31l-4 23h-23z" fill="#c8b4d1"/><path d="M478 333c-15-17-13-28-5-34 10 9 12 20 5 34zM482 333c1-18 10-28 19-26 1 12-6 22-19 26z" fill="#91a58f"/>
+  <path d="M91 333h47v8H91z" fill="#e6d8e8"/><path d="M98 328h34v5H98z" fill="#bba8c8"/>
+  <text x="275" y="399" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-style="italic" fill="#796487">little by little, building big ideas</text>
+</svg>
